@@ -9,7 +9,7 @@ Estudio Ingeniería en Software y Sistemas Computacionales en la Universidad La 
 | Proyecto | Qué hace | Tecnologías |
 | --- | --- | --- |
 | [ISP Manager](https://new-horizons-tech.vercel.app/proyectos/isp-manager) | Clientes, cobranza y cortes automáticos en MikroTik para proveedores de internet. En producción con **unos 600 clientes**; código privado (video y capturas en el enlace). | Python · PostgreSQL · MikroTik |
-| [Monitor OLT V-SOL](https://new-horizons-tech.vercel.app/proyectos/monitor-olt) | Monitoreo en tiempo real de ONU, potencia óptica y fallas en OLT V-SOL, con avisos e historial. En producción con información de **unas 200 OLT**; código privado. | Python · GPON · SSH |
+| [Monitor OLT V-SOL](https://new-horizons-tech.vercel.app/proyectos/monitor-olt) | Monitoreo en tiempo real de ONU, potencia óptica y fallas en OLT V-SOL, con avisos e historial. En producción con **unas 200 ONU** monitoreadas; código privado. | Python · GPON · SSH |
 | [NetDesigner Web](https://new-horizons-tech.vercel.app/netdesigner) | Dibuja una red y genera la configuración Cisco IOS de cada router. Versión de escritorio: [Net-Designer](https://github.com/gabrielCM2003/Net-Designer). | Angular · Node.js · Python |
 | [Traductor LSM](https://github.com/gabrielCM2003/traductor-lsm-version2) | Reconoce la Lengua de Señas Mexicana con la cámara: alfabeto estático, alfabeto dinámico y palabras. Guante instrumentado para Indivisa Ingenium 2026. | Python · MediaPipe · ONNX · PyQt6 |
 | [SENTINEL](https://github.com/gabrielCM2003/Sentinel) | Dron DJI con detección en tiempo real, reconocimiento facial y seguimiento con filtro de Kalman. | Python · YOLOv8 · OpenCV · FaceNet |
